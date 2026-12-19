@@ -4,13 +4,15 @@ VEHICLE 12V SYSTEM
               │                         │
           +12V INPUT               GROUND INPUT
               │                         │
+          [ 1A FUSE ]                    │
+              │                         │
               ▼                         ▼
                     ┌─────────────┐
                     │   HW-517    │
                     │             │
- PWM SIGNAL ───────►│ Pin 4 (PWM) │
- from LED strip     │             │
- cable 14A 971 014  │ Pin 1 (GND) │◄──── Ground
+ PWM SIGNAL ───────►│ PWM INPUT   │
+                    │             │
+ GND REFERENCE ────►│ GND INPUT   │
                     │             │
                     │   OUTPUT    │
                     └──────┬──────┘
@@ -30,5 +32,30 @@ VEHICLE 12V SYSTEM
 EXISTING FRONT LED STRIP CABLE
 PART NUMBER: 14A 971 014
 
-             Pin 4 ────────────────► HW-517 Pin 4 (PWM)
-             Pin 1 ────────────────► HW-517 Pin 1 (GND)
+        ID.7 PRO FASTBACK (MARK - 2024)
+
+             Pin 4 ────────────────► HW-517 PWM INPUT
+             Pin 1 ────────────────► HW-517 GND INPUT
+
+
+        ID.7 TOURER PRO (EVGENIJ - JUNE 2024)
+
+             Pin 2 ────────────────► HW-517 PWM INPUT
+             Pin 1 ────────────────► HW-517 GND INPUT
+
+             Pin 4 ────────────────► NOT USED
+
+
+==================================================
+NOTES
+==================================================
+
+- Vehicle 12V supplies the HW-517.
+- 1A inline fuse protects the 12V supply.
+- Front LED strip cable provides the PWM trigger.
+- Pin 1 provides the ground reference.
+- Pin 4 is used on Mark's Fastback.
+- Pin 2 is used on Evgenij's Tourer.
+- HW-517 output supplies 12V and Ground to the emblem.
+- OEM emblem has integrated fade-in / fade-out.
+- No external PWM generator or coding required.
